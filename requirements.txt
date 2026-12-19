@@ -1,3 +1,4 @@
-eclipse-sumo
-traci
-sumolib
+# EcoTwin Python dependencies (Python 3.13)
+eclipse-sumo==1.29.0
+traci==1.29.0
+sumolib==1.29.0
