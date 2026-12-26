@@ -2,7 +2,8 @@ import os
 import numpy as np
 import gymnasium as gym
 from gymnasium import spaces
-import traci
+import libsumo as traci
+from sumolib import checkBinary
 
 CFG = os.path.join(os.path.dirname(__file__), "..", "sumo", "grid.sumocfg")
 
@@ -38,7 +39,7 @@ class EcoTwinEnv(gym.Env):
         self.action_space = spaces.MultiDiscrete([2] * n)
 
     def _start(self):
-        traci.start(["sumo", "-c", self.cfg, "--no-warnings", "--no-step-log"])
+        traci.start([checkBinary("sumo"), "-c", self.cfg, "--no-warnings", "--no-step-log"])
         self.running = True
 
     def _close(self):
