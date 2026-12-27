@@ -16,7 +16,7 @@ class EcoTwinEnv(gym.Env):
     Reward = -(total waiting time) - lam * (total CO2).
     """
 
-    def __init__(self, cfg=CFG, lam=0.0005, step_len=10, max_steps=360):
+    def __init__(self, cfg=CFG, lam=0.002, step_len=10, max_steps=360):
         super().__init__()
         self.cfg = cfg
         self.lam = lam
