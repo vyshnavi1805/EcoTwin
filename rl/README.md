@@ -7,11 +7,7 @@
 - Compare 0.0005 and 0.005 during Week 3 training.
 
 ## Baseline vs random policy (60 steps, about 600 simulated seconds)
-- keep phase: reward=<paste>, wait=<paste>, co2=<paste>
-- random: reward=<paste>, wait=<paste>, co2=<paste>
-- Week 3 goal: the trained PPO agent should beat keep phase on reward.
-
-## Baseline vs random policy (60 steps, about 600 simulated seconds)
-- keep phase: reward=<paste>, wait=<paste>, co2=<paste>
-- random: reward=<paste>, wait=<paste>, co2=<paste>
-- Week 3 goal: the trained PPO agent should beat keep phase on reward.
+- keep phase: reward=-28761, wait=16230, co2=6265372
+- random: reward=-22124, wait=8817, co2=6653627
+- Random switching cuts waiting time by about 46% but raises CO2 by about 6%.
+- Week 3 goal: the trained PPO agent should beat keep phase on both wait and CO2.
