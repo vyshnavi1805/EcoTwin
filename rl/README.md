@@ -17,3 +17,11 @@
 - Run a short first training to confirm the loop works.
 - Compare lam = 0.0005, 0.002 and 0.005 against the keep-phase baseline.
 - Save checkpoints and log reward, wait and CO2 per episode.
+
+## PPO first run (Stable-Baselines3, 3600 steps, lam 0.002)
+- Training loop works: about 15 steps per second on CPU.
+- Raw rewards were about -3e7 and value_loss about 3e12, so the policy barely changed
+  (clip_fraction 0, approx_kl about 1e-8).
+- Evaluation: reward=-21694, wait=8093, co2=6800417.
+  Waiting time is lower than keep-phase (16230), but CO2 is higher than keep-phase (6265372).
+- Fix: normalize observations and rewards with VecNormalize, then train longer (20000 steps).
