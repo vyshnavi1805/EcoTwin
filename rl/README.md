@@ -25,3 +25,6 @@
 - Evaluation: reward=-21694, wait=8093, co2=6800417.
   Waiting time is lower than keep-phase (16230), but CO2 is higher than keep-phase (6265372).
 - Fix: normalize observations and rewards with VecNormalize, then train longer (20000 steps).
+
+## PPO normalized run (20000 steps, lam 0.002)
+- Keep-phase baseline: reward=-28761, wait=16230, co2=6265372
