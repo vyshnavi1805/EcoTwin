@@ -28,3 +28,10 @@
 
 ## PPO normalized run (20000 steps, lam 0.002)
 - Keep-phase baseline: reward=-28761, wait=16230, co2=6265372
+
+## Week 3 training setup
+- Algorithm: PPO from Stable-Baselines3 (RLlib skipped because of Windows and Python 3.13 issues).
+- Wrapper: VecNormalize on observations and rewards, because raw CO2 values are about 100000 per step.
+- Usage: python train_ppo.py <lam> <total_steps>, for example python train_ppo.py 0.002 20000.
+- Output: the trained model, the normalizer stats, and one evaluation line with raw reward, wait and CO2.
+- Runs planned: lam 0.0005, 0.002 and 0.005, each compared with the keep-phase baseline.

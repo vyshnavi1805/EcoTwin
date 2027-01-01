@@ -2,3 +2,11 @@
 eclipse-sumo==1.29.0
 traci==1.29.0
 sumolib==1.29.0
+stable-baselines3
+gymnasium
+numpy
+libsumo
+stable-baselines3
+gymnasium
+numpy
+libsumo
